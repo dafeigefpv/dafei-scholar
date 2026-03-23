@@ -1,0 +1,38 @@
+{
+  "name": "multi-scholar-search",
+  "version": "1.1.0",
+  "description": "多源学术文献搜索技能，整合 6 大搜索源（百度学术、Semantic Scholar、arXiv、OpenAlex、Crossref、Google Scholar）",
+  "author": "大飞",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dafeigefpv/dafei-scholar.git"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "academic-search",
+    "scholar",
+    "literature",
+    "论文搜索",
+    "学术搜索"
+  ],
+  "type": "module",
+  "skill": {
+    "main": "multi-scholar-search.skill",
+    "entry": "scripts/main.ts",
+    "requires": {
+      "env": ["BAIDU_API_KEY"],
+      "bins": ["python", "bun", "git"],
+      "python_packages": ["requests"],
+      "npm_packages": ["fast-xml-parser"]
+    }
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.3.0"
+  },
+  "scripts": {
+    "install-deps": "node scripts/install-deps.js",
+    "test": "bun scripts/run-tests.ts"
+  }
+}
